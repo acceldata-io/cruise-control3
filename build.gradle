@@ -582,7 +582,7 @@ subprojects {
     resolutionStrategy {
       eachDependency { details ->
         if (details.requested.group == 'io.netty' && details.requested.version.startsWith('4.1.')) {
-          details.useVersion '4.1.136.Final'
+          details.useVersion '4.1.137.Final'
         }
       }
     }
